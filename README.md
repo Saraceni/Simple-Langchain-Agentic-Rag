@@ -1,4 +1,4 @@
-# Langchain.js simple RAG agent example
+# Langchain.js Agentic RAG Example
 
 The repo contains a large PDF called `pathfinder_rule_book.pdf`. 
 In `index.mts` there's a conversational AI Agent capable of answering questions about the RPG-based game Pathfinder by accessing content from it's rule book.
@@ -25,7 +25,14 @@ pnpm dev
 
 # Installing hnswlib binaries with PNPM
 
-Depending on your node version, OS or architecture you might need to manually install hnswlib binaries if you use PNPM to install your dependencies. To do so you have go to your installation folder
+Depending on your node version, OS or architecture you might need to manually install hnswlib binaries if you use PNPM to install your dependencies. 
+For example, if you run pnpm dev and when trying to create the vectorstore you get an error like:
+
+```bash
+Error: Could not import hnswlib-node. Please install hnswlib-node as a dependency with, e.g. `npm install -S hnswlib-node`.
+```
+
+To solve this problem and install the libraries go to your hnswlib-node installation folder
 
 ```bash
 cd node_modules/.pnpm/hnswlib-node@[version]/node_modules/hnswlib-node
