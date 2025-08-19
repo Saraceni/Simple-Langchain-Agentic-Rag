@@ -28,9 +28,9 @@ pnpm dev
 Depending on your node version, OS or architecture you might need to manually install hnswlib binaries if you use PNPM to install your dependencies. 
 For example, if you run pnpm dev and when trying to create the vectorstore you get an error like:
 
-```bash
-Error: Could not import hnswlib-node. Please install hnswlib-node as a dependency with, e.g. `npm install -S hnswlib-node`.
-```
+
+```Error: Could not import hnswlib-node. Please install hnswlib-node as a dependency with, e.g. `npm install -S hnswlib-node`.```
+
 
 To solve this problem and install the libraries go to your hnswlib-node installation folder
 
